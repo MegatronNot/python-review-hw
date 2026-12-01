@@ -1,6 +1,7 @@
-def sum_positive_numbers(numbers):
-    total_sum = 0
+def sum_positive(numbers):
+    """Возвращает сумму всех положительных чисел в списке."""
+    total = 0
     for number in numbers:
         if number > 0:
-            total_sum += number
-    return total_sum
+            total += number
+    return total
